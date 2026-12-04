@@ -1,0 +1,255 @@
+$begin '$base_index$'
+  $begin 'properties'
+    all_levels=000000000000
+    time(year=000000002026, month=000000000012, day=000000000002, hour=000000000020, min=000000000030, sec=000000000019)
+    version=000000000000
+  $end 'properties'
+  $begin '$base_index$'
+    $index$(pos=000000008553, lin=000000000234, lvl=000000000000)
+  $end '$base_index$'
+$end '$base_index$'
+$begin 'SolutionBlock18'
+	SolutionName='AdaptivePass'
+	SolutionID=52
+	V=506
+	$begin 'States'
+		F(VID=419, Ver=506)
+	$end 'States'
+	$begin 'Definition'
+		SamplingInterpolation=false
+		Frequencies(2620000000)
+		SolutionType=6
+		CenterFreq=0
+	$end 'Definition'
+	IsImported=false
+	IsTable=false
+	IsMatrixDataTable=false
+	SweepID=-1
+	KeepAllFastSweepFields=false
+	$begin 'M'
+		$begin 'SubData'
+			ID=1
+			M(VID=419, Ver=506, File='DV419_SOL52_M1_V506.sd')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=2
+			M(VID=419, Ver=506, File='DV419_SOL52_M2_V506.sd')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=3
+			M(VID=419, Ver=506, File='DV419_SOL52_M3_V506.sd')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=4
+			M(VID=419, Ver=506, File='DV419_SOL52_M4_V506.sd')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=5
+			M(VID=419, Ver=506, File='DV419_SOL52_M5_V506.sd')
+		$end 'SubData'
+	$end 'M'
+$end 'SolutionBlock18'
+$begin 'BlockMapName'
+	FileHeader='SolutionBlock1'
+	'SolutionKey(SimSetup=51, Instance=\'SetupDefinition\', Solution=-1, VersionID=506)'='SolutionBlock21'
+	'SolutionKey(SimSetup=51, Instance=\'SolutionDefinition\', Solution=52, VersionID=506)'='SolutionBlock18'
+	'SolutionKey(SimSetup=51, Instance=\'SolutionDefinition\', Solution=53, VersionID=506)'='SolutionBlock19'
+	'SolutionKey(SimSetup=51, Instance=\'SolutionDefinition\', Solution=57, VersionID=506)'='SolutionBlock20'
+$end 'BlockMapName'
+$begin 'SolutionBlock19'
+	SolutionName='LastAdaptive'
+	SolutionID=53
+	V=506
+	$begin 'States'
+		F(VID=419, Ver=506)
+	$end 'States'
+	$begin 'Definition'
+		SamplingInterpolation=false
+		Frequencies(2620000000)
+		SolutionType=6
+		CenterFreq=0
+	$end 'Definition'
+	IsImported=false
+	IsTable=false
+	IsMatrixDataTable=false
+	SweepID=-1
+	KeepAllFastSweepFields=false
+	$begin 'M'
+		$begin 'SubData'
+			ID=0
+			M(VID=419, Ver=506, File='DV419_SOL53_M0_V506.sd')
+		$end 'SubData'
+	$end 'M'
+	$begin 'Fields'
+		IDDblMap(479, 2620000000)
+		$begin 'DataMap'
+			VID=419
+			Ver=506
+			F(DblID=479, Dir='DV419_S53_V506_F479/')
+		$end 'DataMap'
+	$end 'Fields'
+$end 'SolutionBlock19'
+$begin 'SolutionBlock20'
+	SolutionName='Sweep'
+	SolutionID=57
+	V=506
+	$begin 'States'
+		F(VID=419, Ver=506)
+	$end 'States'
+	$begin 'Definition'
+		SamplingInterpolation=false
+		Frequencies(2096000000, 2109100000, 2122200000, 2135300000, 2148400000, 2161500000, 2174600000, 2187700000, 2200800000, 2213900000, 2227000000, 2240100000, 2253200000, 2266300000, 2279400000, 2292500000, 2305600000, 2318700000, 2331800000, 2344900000, 2358000000, 2371100000, 2384200000, 2397300000, 2410400000, 2423500000, 2436600000, 2449700000, 2462800000, 2475900000, 2489000000, 2502100000, 2515200000, 2528300000, 2541400000, 2554500000, 2567600000, 2580700000, 2593800000, 2606900000, 2620000000, 2633100000, 2646200000, 2659300000, 2672400000, 2685500000, 2698600000, 2711700000, 2724800000, 2737900000, 2751000000, 2764100000, 2777200000, 2790300000, 2803400000, 2816500000, 2829600000, 2842700000, 2855800000, 2868900000, 2882000000, 2895100000, 2908200000, 2921300000, 2934400000, 2947500000, 2960600000, 2973700000, 2986800000, 2999900000, 3013000000, 3026100000, 3039200000, 3052300000, 3065400000, 3078500000, 3091600000, 3104700000, 3117800000, 3130900000, 3144000000)
+		SolutionType=5
+		CenterFreq=0
+	$end 'Definition'
+	IsImported=false
+	IsTable=false
+	IsMatrixDataTable=false
+	SweepID=0
+	KeepAllFastSweepFields=false
+	$begin 'M'
+		$begin 'SubData'
+			ID=0
+			M(VID=419, Ver=506, File='DV419_SOL57_M0_V506.sd')
+		$end 'SubData'
+	$end 'M'
+	$begin 'TransientSolveStauts'
+		SS(VID=419, Ver=506, SS=1)
+	$end 'TransientSolveStauts'
+	$begin 'SolverUsage'
+		IDDblMap(586, 3144000000, 587, 2096000000, 588, 2358000000, 589, 2882000000, 590, 3013000000, 591, 2751000000, 592, 2489000000, 593, 2227000000)
+		$begin 'DataMap'
+			VID=419
+			Ver=506
+			SU(DblID=587, SU='DV419_S57_V506_F587_SU.txt')
+			SU(DblID=593, SU='DV419_S57_V506_F593_SU.txt')
+			SU(DblID=588, SU='DV419_S57_V506_F588_SU.txt')
+			SU(DblID=592, SU='DV419_S57_V506_F592_SU.txt')
+			SU(DblID=591, SU='DV419_S57_V506_F591_SU.txt')
+			SU(DblID=589, SU='DV419_S57_V506_F589_SU.txt')
+			SU(DblID=590, SU='DV419_S57_V506_F590_SU.txt')
+			SU(DblID=586, SU='DV419_S57_V506_F586_SU.txt')
+		$end 'DataMap'
+	$end 'SolverUsage'
+$end 'SolutionBlock20'
+$begin 'SolutionBlock21'
+	SimSetupID=51
+	SimSetupName='Setup1'
+	VersionID=506
+	$begin 'EmConvergenceData'
+		EmConv(VID=419, Ver=506, EmConv='DV419_S51_V506.EMConvData')
+	$end 'EmConvergenceData'
+	IsImported=false
+	IsTable=false
+	SolveSetupID=0
+	$begin 'CurrMeshes'
+		M(VID=419, Ver=506, Dir='DV419_S51_V506.cmesh/')
+	$end 'CurrMeshes'
+	MeshAssemVersionID=23
+	$begin 'NextAssemVersionID'
+		NextUniqueID=24
+		MoveBackwards=false
+	$end 'NextAssemVersionID'
+	$begin 'CurrentMeshG3DErrorDir'
+		ME(VID=419, Ver=506, Dir='DV419_S51_V506.g3derr/')
+	$end 'CurrentMeshG3DErrorDir'
+	$begin 'ADP'
+		$begin 'SubData'
+			ID=5
+			ADP(VID=419, Ver=506, Dir='DV419_S51_ADP5_V506.sd/')
+		$end 'SubData'
+	$end 'ADP'
+	$begin 'SU'
+		$begin 'SubData'
+			ID=1
+			SU(VID=419, Ver=506, File='DV419_S51_SD1_V506.su')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=2
+			SU(VID=419, Ver=506, File='DV419_S51_SD2_V506.su')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=3
+			SU(VID=419, Ver=506, File='DV419_S51_SD3_V506.su')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=4
+			SU(VID=419, Ver=506, File='DV419_S51_SD4_V506.su')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=5
+			SU(VID=419, Ver=506, File='DV419_S51_SD5_V506.su')
+		$end 'SubData'
+	$end 'SU'
+	$begin 'WaveAdapt'
+		WA(VID=419, Ver=506, A=1)
+	$end 'WaveAdapt'
+	$begin 'LastPassNumbers'
+		LP(VID=419, Ver=506, P=5)
+	$end 'LastPassNumbers'
+	$begin 'Profiles'
+		P(VID=419, Ver=506, File='DV419_S51_V506.profile')
+	$end 'Profiles'
+	$begin 'MI'
+		$begin 'SubData'
+			ID=0
+			MI(VID=419, Ver=506, Dir='DV419_S51_MI0_V506.sd/')
+		$end 'SubData'
+	$end 'MI'
+$end 'SolutionBlock21'
+$begin 'SolutionBlock1'
+	ProductName=''
+	CircuitName='HFSSDesign2'
+	VersionID=506
+	PostProcess=false
+	LossLess=true
+	NextUniqueID=599
+	MoveBackwards=false
+	$begin 'VariationIDs'
+		Map(V='arm=\'26.603719499999997mm\' clearance=\'28.60615mm\' d=\'57.212299999999999mm\' f0=\'2.6200000000000001GHz\' g=\'0.57212300000000005mm\' L=\'53.779561999999991mm\' Lambda0=\'114.4246mm\' radius=\'0.2288492mm\'', ID=139)
+		Map(V='arm=\'26.603719499999997mm\' clearance=\'28.60615mm\' d=\'57.212299999999999mm\' f0=\'2.6200000000000001GHz\' g=\'0.57212300000000005mm\' L=\'53.779561999999991mm\' Lambda0=\'114.4246mm\' radius=\'0.2288492mm\' Spacing=\'57.212299999999999mm\'', ID=146)
+		Map(V='arm=\'26.603719499999997mm\' clearance=\'28.60615mm\' d=\'57.212299999999999mm\' f0=\'2.6200000000000001GHz\' g=\'0.57212300000000005mm\' L=\'53.779561999999991mm\' Lambda0=\'114.4246mm\' radius=\'0.2288492mm\' spancing=\'171.6369mm\'', ID=331)
+		Map(V='arm=\'26.603719499999997mm\' clearance=\'28.60615mm\' d=\'57.212299999999999mm\' f0=\'2.6200000000000001GHz\' g=\'0.57212300000000005mm\' L=\'53.779561999999991mm\' Lambda0=\'114.4246mm\' radius=\'0.2288492mm\' spancing=\'57.212299999999999mm\'', ID=419)
+		Map(V='arm=\'28.320088500000001mm\' clearance=\'28.60615mm\' d=\'57.212299999999999mm\' f0=\'2.6200000000000001GHz\' g=\'0.57212300000000005mm\' L=\'57.212299999999999mm\' Lambda0=\'114.4246mm\' radius=\'0.2288492mm\'', ID=54)
+	$end 'VariationIDs'
+	$begin 'LinkedDataList'
+	$end 'LinkedDataList'
+	$begin 'InitialMeshes'
+		M(VID=419, Ver=506, Dir='DV419_V506.imesh/')
+	$end 'InitialMeshes'
+	MeshAssemVersionID=42
+	$begin 'NextAssemVersionID'
+		NextUniqueID=43
+		MoveBackwards=false
+	$end 'NextAssemVersionID'
+	$begin 'MeshImprintMap'
+		MI(VID=419, Ver=506, MI='DV419_V506.Imprint.idmap')
+	$end 'MeshImprintMap'
+	$begin 'DefinitionMeshes'
+		$begin 'DefMeshes_Comp-1'
+			DefinitionID=-1
+			VersionID=41
+			VIDMap('arm=\'26.603719499999997mm\' clearance=\'28.60615mm\' g=\'0.57212300000000005mm\' L=\'53.779561999999991mm\' Lambda0=\'114.4246mm\' radius=\'0.2288492mm\' spancing=\'57.212299999999999mm\'', 455)
+			DM(VID=455, Ver=41, Dir='NDV455_V41.dmesh/')
+		$end 'DefMeshes_Comp-1'
+	$end 'DefinitionMeshes'
+	$begin 'MI'
+		$begin 'SubData'
+			ID=0
+			MI(VID=419, Ver=506, Dir='DV419_MI0_V506.sd/')
+		$end 'SubData'
+	$end 'MI'
+	VersionID2=507
+$end 'SolutionBlock1'
+$begin '$index$'
+	$begin '$index$'
+		SolutionBlock1(pos=6200, lin=190, lvl=0)
+		SolutionBlock18(pos=370, lin=1, lvl=0)
+		BlockMapName(pos=1263, lin=42, lvl=0)
+		SolutionBlock19(pos=1759, lin=49, lvl=0)
+		SolutionBlock20(pos=2422, lin=82, lvl=0)
+		SolutionBlock21(pos=4611, lin=125, lvl=0)
+		$base_index$(pos=0, lin=1, lvl=0)
+		$index$(pos=8553, lin=234, lvl=0)
+	$end '$index$'
+$end '$index$'

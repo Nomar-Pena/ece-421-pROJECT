@@ -1,0 +1,70 @@
+$begin 'EMConvergenceData'
+	$begin 'ConvInfo'
+		IsConverged=true
+		MaxPasses='6'
+		MinPasses='1'
+		ConvTarget='0.05'
+		ConvTargetConsecPasses='1'
+		ConvCurrentConsecPasses='1'
+	$end 'ConvInfo'
+	$begin 'ConvValues'
+		$begin 'QuantityValues'
+			PassNo=1
+			Intrinsics=''
+			SolvedElements(9.8230000000000000e+03, 0.0000000000000000e+00)
+		$end 'QuantityValues'
+		$begin 'QuantityValues'
+			PassNo=1
+			Intrinsics='Freq=\'2620000000\''
+			SolvedElements(9.8230000000000000e+03, 0.0000000000000000e+00)
+		$end 'QuantityValues'
+		$begin 'QuantityValues'
+			PassNo=2
+			Intrinsics=''
+			SolvedElements(1.2764000000000000e+04, 0.0000000000000000e+00)
+			MaxMagDeltaS(2.5485126825963872e-01, 0.0000000000000000e+00)
+		$end 'QuantityValues'
+		$begin 'QuantityValues'
+			PassNo=2
+			Intrinsics='Freq=\'2620000000\''
+			SolvedElements(1.2764000000000000e+04, 0.0000000000000000e+00)
+			MaxMagDeltaS(2.5485126825963872e-01, 0.0000000000000000e+00)
+		$end 'QuantityValues'
+		$begin 'QuantityValues'
+			PassNo=3
+			Intrinsics=''
+			SolvedElements(1.6579000000000000e+04, 0.0000000000000000e+00)
+			MaxMagDeltaS(9.4999665323586349e-02, 0.0000000000000000e+00)
+		$end 'QuantityValues'
+		$begin 'QuantityValues'
+			PassNo=3
+			Intrinsics='Freq=\'2620000000\''
+			SolvedElements(1.6579000000000000e+04, 0.0000000000000000e+00)
+			MaxMagDeltaS(9.4999665323586349e-02, 0.0000000000000000e+00)
+		$end 'QuantityValues'
+		$begin 'QuantityValues'
+			PassNo=4
+			Intrinsics=''
+			SolvedElements(2.1511000000000000e+04, 0.0000000000000000e+00)
+			MaxMagDeltaS(1.0337500466120603e-01, 0.0000000000000000e+00)
+		$end 'QuantityValues'
+		$begin 'QuantityValues'
+			PassNo=4
+			Intrinsics='Freq=\'2620000000\''
+			SolvedElements(2.1511000000000000e+04, 0.0000000000000000e+00)
+			MaxMagDeltaS(1.0337500466120603e-01, 0.0000000000000000e+00)
+		$end 'QuantityValues'
+		$begin 'QuantityValues'
+			PassNo=5
+			Intrinsics=''
+			SolvedElements(2.7882000000000000e+04, 0.0000000000000000e+00)
+			MaxMagDeltaS(3.8316345623926135e-02, 0.0000000000000000e+00)
+		$end 'QuantityValues'
+		$begin 'QuantityValues'
+			PassNo=5
+			Intrinsics='Freq=\'2620000000\''
+			SolvedElements(2.7882000000000000e+04, 0.0000000000000000e+00)
+			MaxMagDeltaS(3.8316345623926135e-02, 0.0000000000000000e+00)
+		$end 'QuantityValues'
+	$end 'ConvValues'
+$end 'EMConvergenceData'

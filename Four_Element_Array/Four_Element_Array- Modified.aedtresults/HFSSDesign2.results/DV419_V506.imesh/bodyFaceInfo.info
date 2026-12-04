@@ -1,0 +1,104 @@
+$begin 'DesignData'
+	Version=242
+	$begin 'VariableValues'
+	$end 'VariableValues'
+	$begin 'PartsInfo'
+		Part(6, true, 'Upper_Arm', false, 'pec', 3, 9, 8, 7, true, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, false, false, -1, 143, 175, 143, false)
+		Part(15, true, 'Lower_Arm', false, 'pec', 3, 18, 17, 16, true, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, false, false, -1, 143, 175, 143, false)
+		Part(24, false, 'Feed_Port', true, 'vacuum', 1, 34, true, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, false, false, -1, 143, 175, 143, false)
+		Part(36, true, 'Vacuum_Box', true, 'vacuum', 6, 37, 39, 40, 41, 38, 42, true, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, false, false, -1, 143, 175, 143, false)
+		Part(65, true, 'Lower_Arm_1', false, 'pec', 3, 68, 67, 66, true, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, false, false, -1, 143, 175, 143, false)
+		Part(72, true, 'Lower_Arm_2', false, 'pec', 3, 75, 74, 73, true, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, false, false, -1, 143, 175, 143, false)
+		Part(79, true, 'Lower_Arm_3', false, 'pec', 3, 82, 81, 80, true, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, false, false, -1, 143, 175, 143, false)
+		Part(87, true, 'Upper_Arm_1', false, 'pec', 3, 90, 89, 88, true, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, false, false, -1, 143, 175, 143, false)
+		Part(94, true, 'Upper_Arm_2', false, 'pec', 3, 97, 96, 95, true, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, false, false, -1, 143, 175, 143, false)
+		Part(101, true, 'Upper_Arm_3', false, 'pec', 3, 104, 103, 102, true, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, false, false, -1, 143, 175, 143, false)
+		Part(109, false, 'Feed_Port_1', true, 'vacuum', 1, 110, true, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, false, false, -1, 143, 175, 143, false)
+		Part(120, false, 'Feed_Port_2', true, 'vacuum', 1, 121, true, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, false, false, -1, 143, 175, 143, false)
+		Part(131, false, 'Feed_Port_3', true, 'vacuum', 1, 132, true, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, false, false, -1, 143, 175, 143, false)
+	$end 'PartsInfo'
+	$begin 'FacesInfo'
+		Face(7, 6, 3.82535e-05, 2.8758, false, 0, 0, 0, -10, -10, -10, 0)
+		Face(8, 6, 1.64531e-07, 1.4379, true, 4.022e-17, 4.42244e-33, 0.286062, -0, -0, -1, 0)
+		Face(9, 6, 1.64531e-07, 1.4379, true, 0, 2.21122e-33, 26.8898, 0, 0, 1, 0)
+		Face(16, 15, 3.82535e-05, 2.8758, false, 0, 0, 0, -10, -10, -10, 0)
+		Face(17, 15, 1.64531e-07, 1.4379, true, 4.022e-17, 4.42244e-33, -26.8898, -0, -0, -1, 0)
+		Face(18, 15, 1.64531e-07, 1.4379, true, 0, 2.21122e-33, -0.286062, 0, 0, 1, 0)
+		Face(34, 24, 2.6186e-07, 2.05964, true, 4.13748e-17, 6.8791e-17, -2.88579e-17, -9.95799e-17, 1, -1.60812e-16, 4, -0.000228849, 0, -0.000286062, -0.000228849, 9.20044e-20, 0.000286062, 0.000228849, 1.37582e-19, 0.000286061, 0.000228849, 4.55776e-20, -0.000286062)
+		Face(37, 36, 0.013093, 572.123, true, 85.8184, 0, 55.4959, 0, 0, 1, 4, 0.200243, -0.0286062, 0.0554959, 0.200243, 0.0286062, 0.0554959, -0.0286062, 0.0286062, 0.0554959, -0.0286062, -0.0286062, 0.0554959)
+		Face(38, 36, 0.013093, 572.123, true, 85.8185, 0, -55.4959, -0, -0, -1, 4, 0.200243, -0.0286062, -0.0554959, -0.0286062, -0.0286062, -0.0554959, -0.0286062, 0.0286062, -0.0554959, 0.200243, 0.0286062, -0.0554959)
+		Face(39, 36, 0.0254004, 679.682, true, 85.8184, -28.6062, 0, -0, -1, -0, 4, 0.200243, -0.0286062, 0.0554959, -0.0286062, -0.0286062, 0.0554959, -0.0286062, -0.0286062, -0.0554959, 0.200243, -0.0286062, -0.0554959)
+		Face(40, 36, 0.0063501, 336.408, true, -28.6062, 0, 0, -1, -0, -0, 4, -0.0286062, -0.0286062, 0.0554959, -0.0286062, 0.0286062, 0.0554959, -0.0286062, 0.0286062, -0.0554959, -0.0286062, -0.0286062, -0.0554959)
+		Face(41, 36, 0.0254004, 679.682, true, 85.8184, 28.6062, 0, 0, 1, 0, 4, -0.0286062, 0.0286062, 0.0554959, 0.200243, 0.0286062, 0.0554959, 0.200243, 0.0286062, -0.0554959, -0.0286062, 0.0286062, -0.0554959)
+		Face(42, 36, 0.0063501, 336.408, true, 200.243, 0, 0, 1, 0, 0, 4, 0.200243, 0.0286062, -0.0554959, 0.200243, 0.0286062, 0.0554959, 0.200243, -0.0286062, 0.0554959, 0.200243, -0.0286062, -0.0554959)
+		Face(66, 65, 3.82535e-05, 2.8758, false, 0, 0, 0, -10, -10, -10, 0)
+		Face(67, 65, 1.64531e-07, 1.4379, true, 57.2123, 4.42244e-33, -26.8898, -0, -0, -1, 0)
+		Face(68, 65, 1.64531e-07, 1.4379, true, 57.2123, 2.21122e-33, -0.286062, 0, 0, 1, 0)
+		Face(73, 72, 3.82535e-05, 2.8758, false, 0, 0, 0, -10, -10, -10, 0)
+		Face(74, 72, 1.64531e-07, 1.4379, true, 114.425, 4.42244e-33, -26.8898, -0, -0, -1, 0)
+		Face(75, 72, 1.64531e-07, 1.4379, true, 114.425, 2.21122e-33, -0.286062, 0, 0, 1, 0)
+		Face(80, 79, 3.82535e-05, 2.8758, false, 0, 0, 0, -10, -10, -10, 0)
+		Face(81, 79, 1.64531e-07, 1.4379, true, 171.637, 4.42244e-33, -26.8898, -0, -0, -1, 0)
+		Face(82, 79, 1.64531e-07, 1.4379, true, 171.637, 2.21122e-33, -0.286062, 0, 0, 1, 0)
+		Face(88, 87, 3.82535e-05, 2.8758, false, 0, 0, 0, -10, -10, -10, 0)
+		Face(89, 87, 1.64531e-07, 1.4379, true, 57.2123, 4.42244e-33, 0.286062, -0, -0, -1, 0)
+		Face(90, 87, 1.64531e-07, 1.4379, true, 57.2123, 2.21122e-33, 26.8898, 0, 0, 1, 0)
+		Face(95, 94, 3.82535e-05, 2.8758, false, 0, 0, 0, -10, -10, -10, 0)
+		Face(96, 94, 1.64531e-07, 1.4379, true, 114.425, 4.42244e-33, 0.286062, -0, -0, -1, 0)
+		Face(97, 94, 1.64531e-07, 1.4379, true, 114.425, 2.21122e-33, 26.8898, 0, 0, 1, 0)
+		Face(102, 101, 3.82535e-05, 2.8758, false, 0, 0, 0, -10, -10, -10, 0)
+		Face(103, 101, 1.64531e-07, 1.4379, true, 171.637, 4.42244e-33, 0.286062, -0, -0, -1, 0)
+		Face(104, 101, 1.64531e-07, 1.4379, true, 171.637, 2.21122e-33, 26.8898, 0, 0, 1, 0)
+		Face(110, 109, 2.6186e-07, 2.05964, true, 57.2, 6.8791e-17, -2.88579e-17, -9.95799e-17, 1, -1.60812e-16, 4, 0.0569712, 0, -0.000286062, 0.0569712, 9.20044e-20, 0.000286062, 0.0574288, 1.37582e-19, 0.000286061, 0.0574288, 4.55776e-20, -0.000286062)
+		Face(121, 120, 2.6186e-07, 2.05964, true, 114.4, 6.8791e-17, 2.1684e-17, -9.95799e-17, 1, -1.60812e-16, 4, 0.114171, 0, -0.000286062, 0.114171, 9.20044e-20, 0.000286062, 0.114629, 1.37582e-19, 0.000286061, 0.114629, 4.55776e-20, -0.000286062)
+		Face(132, 131, 2.6186e-07, 2.05964, true, 171.6, 6.8791e-17, 2.1684e-17, -9.95799e-17, 1, -1.60812e-16, 4, 0.171371, 0, -0.000286062, 0.171371, 9.20044e-20, 0.000286062, 0.171829, 1.37582e-19, 0.000286061, 0.171829, 4.55776e-20, -0.000286062)
+	$end 'FacesInfo'
+	$begin 'PartAddtionalPiecesInfo'
+		$begin 'Bodies'
+		$end 'Bodies'
+		$begin 'Faces'
+		$end 'Faces'
+	$end 'PartAddtionalPiecesInfo'
+	$begin 'DesignGeometryInfo'
+		ModelUnit='mm'
+		ModelerType=2
+		MinDimensionInModelUnits=1e-06
+		MaxDimensionInModelUnits=10000
+		GlobalCSID=1
+		RegionID=-1
+		PreprocessForwardIdStart=141
+		PreprocessForwardIdEnd=141
+		PreprocessBackwardIdStart=2147483647
+		PreprocessBackwardIdEnd=2147483647
+	$end 'DesignGeometryInfo'
+	$begin 'Point3DDefinitionInfo'
+	$end 'Point3DDefinitionInfo'
+	$begin 'Plane3DDefinitionInfo'
+		Plane(-4, 'Global:XY', 1, -1, true, 5439558, 0, 0, 0, 0, 0, 1)
+		Plane(-3, 'Global:YZ', 1, -1, true, 6422633, 0, 0, 0, 1, 0, 0)
+		Plane(-2, 'Global:XZ', 1, -1, true, 5439558, 0, 0, 0, 0, 1, 0)
+	$end 'Plane3DDefinitionInfo'
+	$begin 'CoordinateSystemInfo'
+		CoordinateSystem(1, 'Global', -1, false, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+	$end 'CoordinateSystemInfo'
+	$begin 'ComponentDefinitionInfo'
+	$end 'ComponentDefinitionInfo'
+	$begin 'ComponentInstanceInfo'
+	$end 'ComponentInstanceInfo'
+	$begin 'GeometryEntityListOperationInfo'
+		$begin 'EntityList'
+			ID=2
+			Name='AllObjects'
+			$begin 'GeometryEntityListParameters'
+				EntityType='Object'
+				EntityList(6, 15, 24, 36, 65, 72, 79, 87, 94, 101, 109, 120, 131)
+			$end 'GeometryEntityListParameters'
+		$end 'EntityList'
+	$end 'GeometryEntityListOperationInfo'
+	$begin 'MaterialManager'
+		$begin 'ProjectMaterials'
+		$end 'ProjectMaterials'
+		$begin 'InternalPrivateMaterials'
+		$end 'InternalPrivateMaterials'
+	$end 'MaterialManager'
+$end 'DesignData'
