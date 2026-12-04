@@ -1,0 +1,30 @@
+Quantity                 Freq            Value              
+Max U                    2.62GHz       618.074740 mW/sr     
+Peak Directivity                         8.246456           
+Peak Gain                                8.373944           
+Peak Realized Gain                       7.767139           
+Peak System Gain                         7.767139           
+Radiated Power                         941.876036 mW        
+Accepted Power                         927.536512 mW        
+Incident Power                           1.000000 W         
+System Power                             1.000000 W         
+Radiation Efficiency                     1.015460           
+Total Efficiency                         0.941876           
+System Efficiency                        0.941876           
+Front to Back Ratio                      1.009757           
+Decay Factor                             0.000000           
+
+rE Field               Freq            Value           (Theta, Phi)        
+Total                  2.62GHz        21.587690 V      (90deg,270deg)      
+X                                      2.839872 V      (164deg,198deg)     
+Y                                      9.724969 V      (132deg,270deg)     
+Z                                     21.587668 V      (90deg,270deg)      
+Phi                                   77.887479 mV     (56deg,254deg)      
+Theta                                 21.587668 V      (90deg,270deg)      
+LHCP                                  15.256560 V      (90deg,270deg)      
+RHCP                                  15.273039 V      (90deg,270deg)      
+Ludwig3/X dominant                     4.200964 V      (88deg,40deg)       
+Ludwig3/Y dominant                    21.587668 V      (90deg,270deg)      
+CoPolar                                4.200964 V      (88deg,40deg)       
+CrossPolar                            21.587668 V      (90deg,270deg)      
+
